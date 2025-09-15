@@ -1,0 +1,26 @@
+[
+  {
+    "id": "BR-101",
+    "title": "Phase II: HER2-Targeted Therapy in Early Breast Cancer",
+    "phase": "Phase II",
+    "status": "Recruiting",
+    "inclusion": [
+      "HER2-positive",
+      "ECOG \u22641"
+    ],
+    "site": "Tata Memorial Centre, Mumbai",
+    "contact": "research@tmc.org"
+  },
+  {
+    "id": "BR-205",
+    "title": "Phase III: Neoadjuvant Chemo + Immunotherapy",
+    "phase": "Phase III",
+    "status": "Active, not recruiting",
+    "inclusion": [
+      "TNBC",
+      "No prior chemo"
+    ],
+    "site": "AIIMS Delhi",
+    "contact": "trials@aiims.ac.in"
+  }
+]

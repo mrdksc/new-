@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LU-112",
+    "title": "Phase II: EGFR Inhibitor in NSCLC",
+    "phase": "Phase II",
+    "status": "Recruiting",
+    "inclusion": [
+      "EGFR mutation",
+      "Stage II\u2013IV"
+    ],
+    "site": "HCG Bengaluru",
+    "contact": "lung@hcg.in"
+  },
+  {
+    "id": "LU-309",
+    "title": "Phase III: Chemo-IO Combo for Advanced NSCLC",
+    "phase": "Phase III",
+    "status": "Enrolling by invitation",
+    "inclusion": [
+      "PD-L1 \u22651%",
+      "ECOG 0\u20131"
+    ],
+    "site": "Apollo Hospitals, Chennai",
+    "contact": "oncology@apollohospitals.com"
+  }
+]

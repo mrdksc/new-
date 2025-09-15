@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --page-bg: #E3F0E7;
+  --light-mint: #F1F7F4;
+  --card: #FFFFFF;
+  --border: #D9E6DF;
+  --primary: #2A6E7B;
+  --primary-hover: #255F6A;
+  --text-dark: #0F4A46;
+  --muted: #335A57;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text-dark);
+}
+
+.focus-ring:focus {
+  outline: 3px solid rgba(42,110,123,0.5);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
